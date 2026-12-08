@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisa Data</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; font-size: 13px; margin: 12px; color: #222; }
+    h2 { font-size: 15px; margin: 0 0 8px; }
+    p.hint { color: #666; margin: 0 0 12px; }
+    .btn { display: block; width: 100%; padding: 8px; margin: 6px 0; border: 1px solid #217346;
+           background: #fff; color: #217346; border-radius: 4px; cursor: pointer; font-size: 13px; }
+    .btn:hover { background: #e8f3ec; }
+    .btn.primary { background: #217346; color: #fff; }
+    label { display: block; margin-top: 10px; }
+    input { width: 60px; padding: 4px; }
+    #status { margin: 10px 0; font-weight: 600; min-height: 16px; }
+    #status.err { color: #b00020; }
+    table { border-collapse: collapse; width: 100%; margin-top: 8px; font-size: 12px; }
+    th, td { border: 1px solid #ddd; padding: 4px; text-align: left; }
+    th { background: #f3f3f3; }
+    .scroll { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h2>Analisa Data</h2>
+  <p class="hint">Blok dulu rentang data di Excel (baris pertama = judul kolom), lalu pilih aksi di bawah.</p>
+
+  <button class="btn primary" id="btnAnalisa">Analisa pilihan</button>
+  <button class="btn" id="btnRingkasan">Buat sheet ringkasan</button>
+  <button class="btn" id="btnTrim">Rapikan teks &amp; tandai duplikat</button>
+
+  <label>Urutkan berdasarkan kolom nomor:
+    <input type="number" id="kolomSort" min="1" value="1">
+  </label>
+  <button class="btn" id="btnSortAsc">Urutkan naik</button>
+  <button class="btn" id="btnSortDesc">Urutkan turun</button>
+
+  <div id="status"></div>
+  <div class="scroll" id="hasil"></div>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>
