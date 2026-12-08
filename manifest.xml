@@ -10,17 +10,17 @@
   <DefaultLocale>id-ID</DefaultLocale>
   <DisplayName DefaultValue="Analisa Data"/>
   <Description DefaultValue="Analisa, bersihkan, dan urutkan data di Excel."/>
-  <IconUrl DefaultValue="https://YOUR-HOST/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://YOUR-HOST/icon-80.png"/>
-  <SupportUrl DefaultValue="https://YOUR-HOST/"/>
+  <IconUrl DefaultValue="https://rais1239.github.io/analisa-data-excel/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://rais1239.github.io/analisa-data-excel/icon-80.png"/>
+  <SupportUrl DefaultValue="https://rais1239.github.io/analisa-data-excel/"/>
   <AppDomains>
-    <AppDomain>https://YOUR-HOST</AppDomain>
+    <AppDomain>https://rais1239.github.io</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Workbook"/>
   </Hosts>
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://YOUR-HOST/taskpane.html"/>
+  <SourceLocation DefaultValue="https://rais1239.github.io/analisa-data-excel/taskpane.html"/>
   </DefaultSettings>
   <Permissions>ReadWriteDocument</Permissions>
 </OfficeApp>
